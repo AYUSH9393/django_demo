@@ -18,8 +18,11 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from base.views import hello_world
+from myapp.views import home, students_api
 
 urlpatterns = [
     path("admin/", admin.site.urls),
     path("hello/",hello_world),
+    path("home/",home),
+    path("api/students/", students_api),
 ]
